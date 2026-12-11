@@ -1,4 +1,4 @@
-const juegos = [
+export const juegos = [
   { id: "1", titulo: "Minecraft", genero: "Sandbox", anio: 2011, puntaje: 9.2, disponible: true, icono: "🧱" },
   { id: "2", titulo: "Tetris", genero: "Puzzle", anio: 1984, puntaje: 8.8, disponible: true, icono: "🟦" },
   { id: "3", titulo: "Hollow Knight", genero: "Plataformas", anio: 2017, puntaje: 9.0, disponible: true, icono: "🦋" },
@@ -12,7 +12,7 @@ const juegos = [
   { id: "11", titulo: "Elden Ring", genero: "Acción", anio: 2022, puntaje: 9.4, disponible: true, icono: "🗡️" },
   { id: "12", titulo: "Terraria", genero: "Sandbox", anio: 2011, puntaje: 8.6, disponible: true, icono: "🌳" }
 ];
-
+/*
 export function buscarPorTitulo(juegos, texto) {
   const textoMinuscula = texto.toLowerCase();
   return juegos.filter((juego) =>
@@ -60,3 +60,4 @@ console.log("¿Hay no disponibles?:", noiHayDisponibles(juegosCongelados));
 console.log("¿Todos >= 8?:", todosConPuntajeMinimo(juegosCongelados, 8));
 console.log("Géneros:", obtenerGeneros(juegosCongelados));
 console.log("Formatear primero:", formatearJuego(juegosCongelados[0]));
+*/
